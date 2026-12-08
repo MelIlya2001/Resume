@@ -454,7 +454,7 @@
       note: "Геймплейное видео — 20 секунд."
     },
     sugar: {
-      title: "SUGAR Adventure",
+      title: "SAHUR Adventure",
       kicker: "Прототип · Unreal Engine 5",
       platform: "PC · GAMEPLAY 0:20",
       summary: "Платформер с переключением 3D → 2D. Портал открывается ключом: в 2D земляные островки выстраиваются по одной оси, а каменные остаются на месте.",
