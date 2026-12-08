@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#17100a"/>
+  <path d="M8 18a4 4 0 0 1 4-4h13l5 5h22a4 4 0 0 1 4 4v27a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4Z" fill="#c9a465" stroke="#6f4d21" stroke-width="2"/>
+  <path d="M14 25h36M14 31h24" stroke="#7b5a2b" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  <circle cx="45" cy="45" r="10" fill="#9d2f25"/>
+  <text x="45" y="49" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#f1e7d3">ИМ</text>
+</svg>
