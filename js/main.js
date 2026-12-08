@@ -474,7 +474,7 @@
       video: "media/video/sugar-gameplay.mp4",
       poster: "media/img/sugar-poster.webp",
       gallery: [
-        { src: "media/img/sugar-1.webp", alt: "Портал на парящем острове в SUGAR Adventure", caption: "Портал между 3D и 2D" },
+        { src: "media/img/sugar-1.webp", alt: "Портал на парящем острове в SAHUR Adventure", caption: "Портал между 3D и 2D" },
         { src: "media/img/sugar-2.webp", alt: "Персонаж-морковка на каменной платформе", caption: "Протагонист на уровне" }
       ],
       links: [
